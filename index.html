@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Autoevaluación de visión del color</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <div class="container">
+        <p class="eyebrow">Herramienta educativa</p>
+        <h1>Autoevaluación de visión del color</h1>
+        <p class="lead">
+          Una prueba breve para explorar posibles dificultades al distinguir colores.
+          No entrega diagnósticos médicos.
+        </p>
+      </div>
+    </header>
+
+    <main id="contenido" class="container">
+      <section id="intro" class="panel" aria-labelledby="intro-title">
+        <h2 id="intro-title">Antes de empezar</h2>
+        <p>
+          Responda según lo que perciba en pantalla. Use buena iluminación, mantenga el brillo
+          de la pantalla cómodo y evite filtros de color durante la prueba.
+        </p>
+
+        <div class="notice" role="note">
+          Esta autoevaluación es solo orientativa. Si tiene dudas sobre su visión del color,
+          consulte a un profesional de salud visual.
+        </div>
+
+        <button id="startButton" type="button">Comenzar prueba</button>
+      </section>
+
+      <section id="test" class="panel" aria-labelledby="questionTitle" hidden>
+        <div class="progress-row">
+          <p id="progressText" class="progress-text" aria-live="polite">Pregunta 1 de 10</p>
+          <div
+            id="progressTrack"
+            class="progress-track"
+            role="progressbar"
+            aria-label="Progreso de la prueba"
+            aria-valuemin="0"
+            aria-valuemax="10"
+            aria-valuenow="1"
+          >
+            <span id="progressBar" class="progress-bar"></span>
+          </div>
+        </div>
+
+        <form id="questionForm" novalidate>
+          <div id="questionArea"></div>
+          <p id="message" class="message" role="alert" aria-live="assertive"></p>
+
+          <div class="actions">
+            <button id="nextButton" type="submit">Continuar</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="results" class="panel" aria-labelledby="resultsTitle" hidden>
+        <h2 id="resultsTitle">Informe final</h2>
+        <div id="resultBadge" class="result-badge" tabindex="-1"></div>
+        <div id="resultDetails" class="result-details"></div>
+
+        <div class="notice strong" role="note">
+          Este resultado no es un diagnóstico médico. Una evaluación clínica puede usar pruebas
+          calibradas, condiciones de iluminación controladas y revisión profesional.
+        </div>
+
+        <button id="restartButton" type="button">Reiniciar prueba</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Material educativo, no médico.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
